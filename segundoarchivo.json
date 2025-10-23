@@ -1,0 +1,25 @@
+{
+    "inicio_partida": {
+      "master": "La posición final del tablero, la base donde todo debe llegar después de un desarrollo. Es la rama estable y funcional.",
+      "preparacion_inicial": "El tablero (repositorio de código) se prepara antes de que empiece la partida. Los jugadores (desarrolladores) se aseguran de tener un estado limpio y actualizado."
+    },
+    "primera_jugada": {
+      "feature_branch": "Cada jugada en ajedrez representa un movimiento que cambia el estado del juego. Al igual que las jugadas, las nuevas características o cambios se implementan en ramas separadas llamadas feature/mi-funcionalidad.",
+      "descripcion": "En GitFlow, los desarrolladores crean una nueva rama de características basada en develop para trabajar de manera aislada."
+    },
+    "medio_juego": {
+      "movimientos_intermedios": "Durante la partida, los jugadores hacen movimientos estratégicos, tratando de mejorar sus posiciones. Lo mismo ocurre cuando los desarrolladores trabajan en una nueva funcionalidad.",
+      "commits": "Cada movimiento en ajedrez es como un commit en Git. Un desarrollador hace commits dentro de su rama feature como una secuencia de pequeños pasos.",
+      "pruebas_ajustes": "El desarrollador realiza pruebas y ajusta su código (movimiento) para asegurar que todo esté en orden antes de integrarlo."
+    },
+    "revision_partida": {
+      "pull_request": "Cuando el trabajo en una rama de características está listo, el desarrollador crea un Pull Request para que otros revisen y aprueben los cambios.",
+      "descripcion": "Durante esta etapa, puede haber revisión de código (como estudiar las jugadas del oponente) y ajustes antes de fusionar la rama de características con develop."
+    },
+    "final_juego": {
+      "merge": "Una vez que la funcionalidad está lista, se fusiona (merge) en la rama de desarrollo (develop). Esto es como una jugada final en ajedrez cuando un jugador logra poner al rey contrario en jaque mate.",
+      "release_branch": "Cuando el desarrollo alcanza un estado suficientemente estable, se crea una rama de release para realizar ajustes y correcciones finales.",
+      "deploy": "Finalmente, el código se despliega a producción, lo que equivale a ganar la partida."
+    },
+  }
+  

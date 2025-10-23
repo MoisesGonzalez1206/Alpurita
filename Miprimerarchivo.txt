@@ -1,0 +1,24 @@
+1. Inicio de la partida (Configuración inicial):
+Master (o main): Es la "posición final" del tablero, la base donde todo debe llegar después de un desarrollo. En un proyecto de software, master es la rama estable y funcional.
+Desarrollo inicial: El "tablero" (repositorio de código) se prepara antes de que empiece la partida. Los jugadores (desarrolladores) se aseguran de tener un estado limpio y actualizado antes de mover sus piezas.
+2. Primera jugada (Creación de una nueva funcionalidad o feature branch):
+Feature branches: Cada jugada en ajedrez representa un "movimiento" que cambia el estado del juego. Al igual que las jugadas, las nuevas características o cambios se implementan en ramas separadas llamadas feature/mi-funcionalidad. Al principio de la partida, cada jugador mueve sus piezas en distintas direcciones, al igual que un desarrollador empieza a trabajar en una nueva característica.
+En GitFlow, los desarrolladores crean una nueva rama de características basada en develop para trabajar de manera aislada.
+3. El medio del juego (Desarrollo activo en la feature branch):
+Movimientos intermedios: Durante la partida de ajedrez, los jugadores hacen movimientos estratégicos, tratando de mejorar sus posiciones. Esto es similar al desarrollo de una funcionalidad, donde los cambios se hacen progresivamente.
+Commit: Cada movimiento en ajedrez es como un commit en Git. Un desarrollador hace commits dentro de su rama feature como una secuencia de pequeños pasos que representan el avance en el trabajo.
+El desarrollador realiza pruebas y ajusta su código (movimiento) para asegurar que todo esté en orden antes de integrarlo.
+4. Revisión de la partida (Pull Request y revisión del código):
+Pull Request (PR): En ajedrez, el análisis de la partida se hace de manera continua, y se pueden prever varias combinaciones de jugadas. De manera similar, cuando el trabajo en una rama de características está listo, el desarrollador crea un Pull Request para que otros revisen y aprueben los cambios.
+Durante esta etapa, puede haber revisión de código (como estudiar las jugadas del oponente) y ajustes antes de combinar la rama de características con la rama principal de desarrollo (develop).
+5. Final del juego (Merge y despliegue en producción):
+Merge: Una vez que la funcionalidad está lista, se "fusiona" (merge) en la rama de desarrollo (develop), lo cual es como una jugada final en ajedrez cuando un jugador logra poner al rey contrario en jaque mate. El código ya está integrado y listo para la siguiente fase.
+Release branch: Cuando el desarrollo alcanza un estado suficientemente estable, se crea una rama de "release" para realizar ajustes y correcciones finales (como en ajedrez, cuando los jugadores hacen movimientos para ganar o terminar la partida).
+Deploy: Finalmente, el código se despliega a producción, que es como ganar la partida. El código ya está en el estado más estable y listo para ser usado por los usuarios finales, lo que equivale a "hacer jaque mate" en ajedrez.
+6. Mantenimiento post-juego (Hotfixes):
+Después de terminar la partida, puede haber movimientos de ajustes rápidos si algo no salió bien en el juego, como en el caso de un hotfix en GitFlow. Aquí, los desarrolladores solucionan problemas urgentes directamente sobre la rama master sin necesidad de pasar por el proceso completo del ciclo de desarrollo.
+Resumen:
+Master = El estado final, la victoria en ajedrez.
+Feature branches = Jugadas iniciales, preparando estrategias.
+Pull Requests = Revisión y planificación de movimientos intermedios.
+Develop = El camino hacia la victoria (bajo desarrollo).
